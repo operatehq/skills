@@ -20,7 +20,7 @@ Dec 8: Sam met Jordan Lee (VP Sales) and Priya at Acme in person and demoed the 
 
 ## Update deal status
 
-Writes a deal's status: what happened last and what happens next, in two sentences, pulled from your call notes, meetings and open tasks. Dated, named, under 40 words, and never a vague "keep pushing". It always gives you copyable text and saves it to your CRM when it can: Operate, HubSpot, Salesforce, Attio, Pipedrive or any CRM your agent has tools for. It can also move a deal to a new stage or close it with a reason.
+Writes a deal's status: what happened last and what happens next, in two sentences, pulled from your call notes, meetings and open tasks. Dated, named, 30 to 40 words, and never a vague "keep pushing". It always gives you copyable text and saves it to your CRM when it can: Operate, HubSpot, Salesforce, Attio, Pipedrive or any CRM your agent has tools for. It can also move a deal to a new stage or close it with a reason.
 
 ```sh
 npx skills add operatehq/skills --skill update-deal-status
