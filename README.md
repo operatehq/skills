@@ -20,6 +20,28 @@ And get a two-sentence status anyone can read at a glance:
 Dec 8: Sam met Jordan Lee (VP Sales) and Priya at Acme in person and demoed the product; they want to explore a design partnership. Next: nothing booked with Acme yet; Sam to introduce Alex by Dec 13 to scope it.
 ```
 
+### What a good status looks like
+
+Two sentences, about 30 to 40 words. Anything longer goes in notes.
+
+**Template**
+
+> [Date]: [what happened, with whom, and what changed or was decided]. Next: [customer step, owner, date] *or* Nothing scheduled; [what it takes to get one].
+
+**Good**
+
+> Dec 9: Priya (VP Ops) confirmed the POC met their routing goal and asked for pricing for 40 seats. Next: pricing review with Priya and their CFO on Dec 16.
+
+> Nov 28: demo to the support team went well, but no economic buyer has been identified. Nothing scheduled; need Dan to ask Marco who signs off on tooling spend.
+
+**Bad**
+
+> Deal is progressing well. Sent follow-up email and deck. Will continue to engage stakeholders and drive toward close this quarter.
+
+The bad one is all seller activity and judgment. It has no date, no customer decision and no agreed next step.
+
+### Install
+
 ```sh
 npx skills add operatehq/skills --skill update-deal-status
 ```
