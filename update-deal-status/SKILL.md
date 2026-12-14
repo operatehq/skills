@@ -22,7 +22,7 @@ Map each step below to that CRM's own tools and fields. The concepts are the sam
 | Find deal | `search_deals`, `get_deal` | `search_crm_objects` on deals | Opportunity query by Name or Account | search the Deals object | deal search |
 | Stages | `list_deal_stages` | the pipeline's stages (`dealstage`) | `StageName` picklist | the Deals `stage` status values | the pipeline's stages (`stage_id`) |
 | Close won/lost | `close_deal` with `reason` (leave `open_next_steps` at `keep`) | closed won/lost `dealstage` + `closed_won_reason` / `closed_lost_reason` | Closed Won/Lost stage + the team's loss reason field | won/lost stage + the team's reason attribute | `status` won/lost + `lost_reason` |
-| Deal status | plan Status (`current_focus`), then Post update | `hs_next_step` or the team's status property | `NextStep` (255 chars) or the team's status field | the team's status or next step attribute | the team's status field, else a pinned note |
+| Deal status | Deal status on the deal plan (`current_focus`) | `hs_next_step` or the team's status property | `NextStep` (255 chars) or the team's status field | the team's status or next step attribute | the team's status field, else a pinned note |
 | Note, follow-up | `create_comment`, `create_task` with `deal_id` | note, task (`manage_crm_objects`) | Task, Chatter post | note, task | note, activity |
 | Conflict guard | `expected_revision` = `updated_at` | re-read before writing | re-read `LastModifiedDate` | re-read before writing | re-read `update_time` |
 
@@ -84,7 +84,7 @@ Good: "Dec 8: Sam met Jordan Lee (VP Sales) and Priya at Acme in person and demo
 
 1. Show me the draft, the health you'd pick if the CRM has one, and anything you couldn't verify. Point out mismatches you spot on the record (wrong owner, stale plan text) without fixing them.
 2. Always give the final status as copyable text: the status alone in a fenced code block, nothing else in it, followed by the deal link. Do this whether or not the CRM write works, so I can paste it anywhere.
-3. On my yes, also write it to the status field if the CRM's tools can, guarded by the last-modified value. If they can't, say so in one line and stop at the copyable text; don't try another route (browser, raw API). Operate can't today: its MCP has no tool to publish a status post or edit an existing shared deal plan, so for Operate always hand me the text to paste into Status and Post update.
-4. When I say it's done, or after a write you made, re-read the deal and confirm exactly what's there: the text, health, who saved it and when. If the CRM separates a saved field from a published post (Operate's plan Status vs Post update), say which one happened.
+3. On my yes, also write it to the status field if the CRM's tools can, guarded by the last-modified value. If they can't, say so in one line and stop at the copyable text; don't try another route (browser, raw API). Operate can't today: its MCP can't edit an existing shared deal plan, so for Operate always hand me the text to paste into the Deal status.
+4. When I say it's done, or after a write you made, re-read the deal and confirm exactly what's there: the text, health, who saved it and when.
 
 Don't change health, confidence, owner or other fields without my yes.
