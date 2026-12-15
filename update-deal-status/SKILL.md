@@ -71,7 +71,7 @@ If a recording stops before the wrap-up, say so: there may be an agreed next ste
 - **Absolute dates.** "Dec 18", never "Fri", "next week" or "by Fri, 18". Weekdays go stale the moment the week turns.
 - **Name people**, with their role when you know it, and the decision or blocker if there is one.
 - **Health must match the words**, if the CRM tracks health. At risk or Off track says why (no next step, a slipped date, a missing buyer).
-- **Short.** 30 to 40 words, 60 at most. Respect the field's own limit (Salesforce `NextStep` is 255 characters). History and caveats go in notes.
+- **Short.** 30 to 40 words, 50 at most. Respect the field's own limit (Salesforce `NextStep` is 255 characters). History and caveats go in notes.
 - **Plain text.** No interpuncts or symbol separators, no internal shorthand the customer wouldn't use.
 
 ### Bad and good
